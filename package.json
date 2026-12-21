@@ -38,6 +38,7 @@
 		"vitest": "^4.1.12"
 	},
 	"overrides": {
+		"@mapbox/node-pre-gyp": "github:mapbox/node-pre-gyp#75b1a736847ca65c7d59d6ae16543a835eb20227",
 		"nanoid": "^5.1.5"
 	},
 	"type": "module",
